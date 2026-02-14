@@ -117,10 +117,20 @@
 @layer base {
   * {
     @apply border-border outline-ring/50;
-    @apply border-border outline-ring/50;
+  }
+  html,
+  body,
+  #root {
+    @apply h-full m-0;
+  }
+  @media (min-width: 1024px) {
+    html,
+    body,
+    #root {
+      overflow: hidden;
+    }
   }
   body {
-    @apply bg-background text-foreground;
     @apply bg-background text-foreground;
   }
 }
