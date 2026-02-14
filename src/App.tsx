@@ -1,9 +1,10 @@
 import { AppLayout } from "./components/layout/AppLayout";
+import { GeneratorShell } from "./components/generators/GeneratorShell";
 
 function App() {
   return (
     <AppLayout>
-      <p className="text-muted-foreground">QR generator</p>
+      <GeneratorShell />
     </AppLayout>
   );
 }
